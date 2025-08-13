@@ -1,0 +1,10 @@
+{
+  "date": "2025-08-10",
+  "files": {
+    "bootstrap": "/Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/bootstrap.json",
+    "players": "/Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/players.json",
+    "teams": "/Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/teams.json",
+    "events": "/Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/events.json"
+  },
+  "created_utc": "2025-08-10T20:57:09Z"
+}

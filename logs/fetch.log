@@ -1,0 +1,226 @@
+2025-08-10 20:58:58,195 INFO __main__: Fetching bootstrap-static...
+2025-08-10 20:58:58,196 INFO data.client: GET https://fantasy.premierleague.com/api/bootstrap-static/ (attempt 1)
+2025-08-10 20:58:58,364 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/bootstrap.json
+2025-08-10 20:58:58,395 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/players.json
+2025-08-10 20:58:58,396 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/teams.json
+2025-08-10 20:58:58,397 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/events.json
+2025-08-10 20:58:58,397 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/manifest.json
+2025-08-10 20:58:58,398 INFO __main__: Fetching fixtures (event=None)...
+2025-08-10 20:58:58,398 INFO data.client: GET https://fantasy.premierleague.com/api/fixtures/ (attempt 1)
+2025-08-10 20:58:58,464 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/fixtures.json
+2025-08-10 20:58:58,464 INFO __main__: Fetching bootstrap to derive element IDs...
+2025-08-10 20:58:58,464 INFO data.client: GET https://fantasy.premierleague.com/api/bootstrap-static/ (attempt 1)
+2025-08-10 20:58:58,563 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/1/ (attempt 1)
+2025-08-10 20:58:58,579 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/1.json
+2025-08-10 20:58:58,784 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/2/ (attempt 1)
+2025-08-10 20:58:58,803 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/2.json
+2025-08-10 20:58:59,004 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/3/ (attempt 1)
+2025-08-10 20:58:59,022 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/3.json
+2025-08-10 20:58:59,226 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/4/ (attempt 1)
+2025-08-10 20:58:59,246 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/4.json
+2025-08-10 20:58:59,447 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/5/ (attempt 1)
+2025-08-10 20:58:59,468 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/5.json
+2025-08-10 20:58:59,674 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/6/ (attempt 1)
+2025-08-10 20:58:59,700 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/6.json
+2025-08-10 20:58:59,901 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/7/ (attempt 1)
+2025-08-10 20:58:59,927 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/7.json
+2025-08-10 20:59:00,132 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/8/ (attempt 1)
+2025-08-10 20:59:00,163 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/8.json
+2025-08-10 20:59:00,368 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/9/ (attempt 1)
+2025-08-10 20:59:00,392 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/9.json
+2025-08-10 20:59:00,598 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/10/ (attempt 1)
+2025-08-10 20:59:00,626 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/10.json
+2025-08-10 20:59:00,829 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/11/ (attempt 1)
+2025-08-10 20:59:00,852 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/11.json
+2025-08-10 20:59:01,058 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/12/ (attempt 1)
+2025-08-10 20:59:01,077 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/12.json
+2025-08-10 20:59:01,282 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/13/ (attempt 1)
+2025-08-10 20:59:01,305 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/13.json
+2025-08-10 20:59:01,508 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/14/ (attempt 1)
+2025-08-10 20:59:01,532 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/14.json
+2025-08-10 20:59:01,737 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/15/ (attempt 1)
+2025-08-10 20:59:01,779 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/15.json
+2025-08-10 20:59:01,981 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/16/ (attempt 1)
+2025-08-10 20:59:02,011 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/16.json
+2025-08-10 20:59:02,217 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/17/ (attempt 1)
+2025-08-10 20:59:02,241 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/17.json
+2025-08-10 20:59:02,446 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/18/ (attempt 1)
+2025-08-10 20:59:02,472 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/18.json
+2025-08-10 20:59:02,677 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/19/ (attempt 1)
+2025-08-10 20:59:02,702 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/19.json
+2025-08-10 20:59:02,908 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/20/ (attempt 1)
+2025-08-10 20:59:02,941 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/20.json
+2025-08-10 20:59:03,146 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/21/ (attempt 1)
+2025-08-10 20:59:03,205 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/21.json
+2025-08-10 20:59:03,405 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/22/ (attempt 1)
+2025-08-10 20:59:03,430 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/22.json
+2025-08-10 20:59:03,634 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/23/ (attempt 1)
+2025-08-10 20:59:03,661 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/23.json
+2025-08-10 20:59:03,866 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/24/ (attempt 1)
+2025-08-10 20:59:03,897 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/24.json
+2025-08-10 20:59:04,101 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/25/ (attempt 1)
+2025-08-10 20:59:04,149 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/25.json
+2025-08-10 20:59:04,354 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/26/ (attempt 1)
+2025-08-10 20:59:04,379 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/26.json
+2025-08-10 20:59:04,584 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/27/ (attempt 1)
+2025-08-10 20:59:04,613 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/27.json
+2025-08-10 20:59:04,818 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/28/ (attempt 1)
+2025-08-10 20:59:04,847 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/28.json
+2025-08-10 20:59:05,052 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/29/ (attempt 1)
+2025-08-10 20:59:05,077 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/29.json
+2025-08-10 20:59:05,283 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/30/ (attempt 1)
+2025-08-10 20:59:05,308 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/30.json
+2025-08-10 20:59:05,514 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/31/ (attempt 1)
+2025-08-10 20:59:05,533 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/31.json
+2025-08-10 20:59:05,734 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/662/ (attempt 1)
+2025-08-10 20:59:05,758 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/662.json
+2025-08-10 20:59:05,962 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/666/ (attempt 1)
+2025-08-10 20:59:05,986 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/666.json
+2025-08-10 20:59:06,191 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/32/ (attempt 1)
+2025-08-10 20:59:06,218 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/32.json
+2025-08-10 20:59:06,423 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/33/ (attempt 1)
+2025-08-10 20:59:06,446 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/33.json
+2025-08-10 20:59:06,652 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/34/ (attempt 1)
+2025-08-10 20:59:06,676 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/34.json
+2025-08-10 20:59:06,877 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/35/ (attempt 1)
+2025-08-10 20:59:06,903 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/35.json
+2025-08-10 20:59:07,109 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/36/ (attempt 1)
+2025-08-10 20:59:07,137 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/36.json
+2025-08-10 20:59:07,342 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/37/ (attempt 1)
+2025-08-10 20:59:07,365 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/37.json
+2025-08-10 20:59:07,568 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/38/ (attempt 1)
+2025-08-10 20:59:07,594 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/38.json
+2025-08-10 20:59:07,800 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/39/ (attempt 1)
+2025-08-10 20:59:07,826 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/39.json
+2025-08-10 20:59:08,031 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/40/ (attempt 1)
+2025-08-10 20:59:08,060 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/40.json
+2025-08-10 20:59:08,261 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/41/ (attempt 1)
+2025-08-10 20:59:08,286 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/41.json
+2025-08-10 20:59:08,492 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/42/ (attempt 1)
+2025-08-10 20:59:08,529 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/42.json
+2025-08-10 20:59:08,734 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/43/ (attempt 1)
+2025-08-10 20:59:08,760 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/43.json
+2025-08-10 20:59:08,965 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/44/ (attempt 1)
+2025-08-10 20:59:08,994 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/44.json
+2025-08-10 20:59:09,199 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/45/ (attempt 1)
+2025-08-10 20:59:09,231 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/45.json
+2025-08-10 20:59:09,436 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/46/ (attempt 1)
+2025-08-10 20:59:09,460 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/46.json
+2025-08-10 20:59:09,665 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/47/ (attempt 1)
+2025-08-10 20:59:09,689 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/47.json
+2025-08-10 20:59:09,894 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/48/ (attempt 1)
+2025-08-10 20:59:09,924 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/48.json
+Saved: {'bootstrap': {'date': '2025-08-10', 'paths': {'bootstrap': '/Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/bootstrap.json', 'players': '/Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/players.json', 'teams': '/Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/teams.json', 'events': '/Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/events.json'}}, 'fixtures': {'date': '2025-08-10', 'count': 380, 'path': '/Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/fixtures.json'}, 'elements': {'date': '2025-08-10', 'saved_files': 50}}
+2025-08-10 21:57:09,210 INFO __main__: Fetching bootstrap-static...
+2025-08-10 21:57:09,211 INFO data.client: GET https://fantasy.premierleague.com/api/bootstrap-static/ (attempt 1)
+2025-08-10 21:57:09,375 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/bootstrap.json
+2025-08-10 21:57:09,406 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/players.json
+2025-08-10 21:57:09,407 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/teams.json
+2025-08-10 21:57:09,408 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/events.json
+2025-08-10 21:57:09,409 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/manifest.json
+2025-08-10 21:57:09,409 INFO __main__: Fetching fixtures (event=None)...
+2025-08-10 21:57:09,409 INFO data.client: GET https://fantasy.premierleague.com/api/fixtures/ (attempt 1)
+2025-08-10 21:57:09,474 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/fixtures.json
+2025-08-10 21:57:09,475 INFO __main__: Fetching bootstrap to derive element IDs...
+2025-08-10 21:57:09,475 INFO data.client: GET https://fantasy.premierleague.com/api/bootstrap-static/ (attempt 1)
+2025-08-10 21:57:09,565 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/1/ (attempt 1)
+2025-08-10 21:57:09,581 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/1.json
+2025-08-10 21:57:09,786 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/2/ (attempt 1)
+2025-08-10 21:57:09,805 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/2.json
+2025-08-10 21:57:10,007 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/3/ (attempt 1)
+2025-08-10 21:57:10,026 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/3.json
+2025-08-10 21:57:10,231 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/4/ (attempt 1)
+2025-08-10 21:57:10,253 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/4.json
+2025-08-10 21:57:10,458 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/5/ (attempt 1)
+2025-08-10 21:57:10,481 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/5.json
+2025-08-10 21:57:10,686 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/6/ (attempt 1)
+2025-08-10 21:57:10,710 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/6.json
+2025-08-10 21:57:10,916 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/7/ (attempt 1)
+2025-08-10 21:57:10,934 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/7.json
+2025-08-10 21:57:11,136 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/8/ (attempt 1)
+2025-08-10 21:57:11,160 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/8.json
+2025-08-10 21:57:11,365 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/9/ (attempt 1)
+2025-08-10 21:57:11,385 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/9.json
+2025-08-10 21:57:11,591 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/10/ (attempt 1)
+2025-08-10 21:57:11,617 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/10.json
+2025-08-10 21:57:11,823 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/11/ (attempt 1)
+2025-08-10 21:57:11,848 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/11.json
+2025-08-10 21:57:12,050 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/12/ (attempt 1)
+2025-08-10 21:57:12,072 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/12.json
+2025-08-10 21:57:12,275 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/13/ (attempt 1)
+2025-08-10 21:57:12,293 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/13.json
+2025-08-10 21:57:12,498 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/14/ (attempt 1)
+2025-08-10 21:57:12,523 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/14.json
+2025-08-10 21:57:12,729 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/15/ (attempt 1)
+2025-08-10 21:57:12,748 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/15.json
+2025-08-10 21:57:12,953 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/16/ (attempt 1)
+2025-08-10 21:57:12,972 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/16.json
+2025-08-10 21:57:13,177 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/17/ (attempt 1)
+2025-08-10 21:57:13,201 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/17.json
+2025-08-10 21:57:13,406 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/18/ (attempt 1)
+2025-08-10 21:57:13,431 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/18.json
+2025-08-10 21:57:13,634 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/19/ (attempt 1)
+2025-08-10 21:57:13,657 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/19.json
+2025-08-10 21:57:13,859 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/20/ (attempt 1)
+2025-08-10 21:57:13,879 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/20.json
+2025-08-10 21:57:14,084 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/21/ (attempt 1)
+2025-08-10 21:57:14,104 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/21.json
+2025-08-10 21:57:14,305 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/22/ (attempt 1)
+2025-08-10 21:57:14,326 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/22.json
+2025-08-10 21:57:14,531 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/23/ (attempt 1)
+2025-08-10 21:57:14,559 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/23.json
+2025-08-10 21:57:14,760 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/24/ (attempt 1)
+2025-08-10 21:57:14,782 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/24.json
+2025-08-10 21:57:14,988 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/25/ (attempt 1)
+2025-08-10 21:57:15,007 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/25.json
+2025-08-10 21:57:15,210 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/26/ (attempt 1)
+2025-08-10 21:57:15,234 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/26.json
+2025-08-10 21:57:15,440 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/27/ (attempt 1)
+2025-08-10 21:57:15,472 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/27.json
+2025-08-10 21:57:15,673 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/28/ (attempt 1)
+2025-08-10 21:57:15,695 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/28.json
+2025-08-10 21:57:15,900 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/29/ (attempt 1)
+2025-08-10 21:57:15,918 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/29.json
+2025-08-10 21:57:16,123 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/30/ (attempt 1)
+2025-08-10 21:57:16,145 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/30.json
+2025-08-10 21:57:16,350 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/31/ (attempt 1)
+2025-08-10 21:57:16,373 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/31.json
+2025-08-10 21:57:16,577 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/662/ (attempt 1)
+2025-08-10 21:57:16,599 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/662.json
+2025-08-10 21:57:16,800 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/666/ (attempt 1)
+2025-08-10 21:57:16,825 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/666.json
+2025-08-10 21:57:17,028 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/32/ (attempt 1)
+2025-08-10 21:57:17,058 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/32.json
+2025-08-10 21:57:17,263 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/33/ (attempt 1)
+2025-08-10 21:57:17,283 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/33.json
+2025-08-10 21:57:17,484 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/34/ (attempt 1)
+2025-08-10 21:57:17,506 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/34.json
+2025-08-10 21:57:17,710 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/35/ (attempt 1)
+2025-08-10 21:57:17,733 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/35.json
+2025-08-10 21:57:17,938 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/36/ (attempt 1)
+2025-08-10 21:57:17,968 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/36.json
+2025-08-10 21:57:18,173 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/37/ (attempt 1)
+2025-08-10 21:57:18,209 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/37.json
+2025-08-10 21:57:18,411 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/38/ (attempt 1)
+2025-08-10 21:57:18,438 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/38.json
+2025-08-10 21:57:18,643 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/39/ (attempt 1)
+2025-08-10 21:57:18,675 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/39.json
+2025-08-10 21:57:18,880 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/40/ (attempt 1)
+2025-08-10 21:57:18,908 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/40.json
+2025-08-10 21:57:19,113 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/41/ (attempt 1)
+2025-08-10 21:57:19,141 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/41.json
+2025-08-10 21:57:19,345 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/42/ (attempt 1)
+2025-08-10 21:57:19,370 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/42.json
+2025-08-10 21:57:19,575 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/43/ (attempt 1)
+2025-08-10 21:57:19,604 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/43.json
+2025-08-10 21:57:19,810 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/44/ (attempt 1)
+2025-08-10 21:57:19,834 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/44.json
+2025-08-10 21:57:20,035 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/45/ (attempt 1)
+2025-08-10 21:57:20,058 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/45.json
+2025-08-10 21:57:20,259 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/46/ (attempt 1)
+2025-08-10 21:57:20,282 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/46.json
+2025-08-10 21:57:20,487 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/47/ (attempt 1)
+2025-08-10 21:57:20,517 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/47.json
+2025-08-10 21:57:20,723 INFO data.client: GET https://fantasy.premierleague.com/api/element-summary/48/ (attempt 1)
+2025-08-10 21:57:20,746 INFO __main__: Wrote /Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/elements/48.json
+Saved: {'bootstrap': {'date': '2025-08-10', 'paths': {'bootstrap': '/Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/bootstrap.json', 'players': '/Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/players.json', 'teams': '/Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/teams.json', 'events': '/Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/events.json'}}, 'fixtures': {'date': '2025-08-10', 'count': 380, 'path': '/Users/jamsu/Desktop/fpl_manager/data/storage/raw/2025-08-10/fixtures.json'}, 'elements': {'date': '2025-08-10', 'saved_files': 50}}
